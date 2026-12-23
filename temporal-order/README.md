@@ -45,6 +45,7 @@ python scaling.py
 python inputs.py
 python sampling.py --encode weights
 python replicate.py
+python training_sensitivity.py
 python controls.py --analysis . --out tables --davis /path/to/DAVIS-2017-trainval-480p.zip --labels /path/to/subject_labels.csv
 python direction.py --analysis . --out tables
 python sources.py /path/to/DAVIS-2017-trainval-480p.zip
@@ -57,6 +58,7 @@ The labels argument to controls.py is optional. Omit it if the infant metadata a
 - `scaling.py` checks material repetition, the sorted and pairwise formulas, both policy paths, class switches and 512 shared draws. Run `python scaling.py --datasets Weizmann KTH --encoders mobile resnet --out basic` for the discovery analysis alone after original benchmark preparation.
 - `inputs.py` fits separate chronological and shuffled probes, then evaluates both on the same held-out examples. In each two-letter code the first letter gives training, the second testing. O is chronological, U shuffled. Correctness is averaged across four held-out random inputs. The 32-frame comparison keeps the one-copy coefficients.
 - `sampling.py` uses adjacent duplication or new samples over the entire recorded interval. The original frame experiment uses central 16-frame windows. Their baselines need not coincide.
+- `training_sensitivity.py` omits each training participant in turn and refits the classifier and both scalers. It keeps test people and permutations fixed and reports only ranges and counts. This post hoc diagnostic assesses training influence. The 23 fits are dependent.
 - `replicate.py` recomputes all external scale contrasts and video accuracies from the stored features with separate code. `verify_scaling.py` checks aggregate numerical relationships. `controls.py`, `direction.py` and `sources.py` reproduce the post hoc controls.
 - Accuracy and loss fields in CSV files are fractions. Multiply differences by 100 for percentage points. Updated and frozen refer to ordered training statistics. A change in the scaler is distinct from fitting a new classifier. Token permutations occur after contextual encoding. They cannot remove all timing information from the vectors.
 
