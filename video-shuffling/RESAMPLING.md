@@ -1,0 +1,7 @@
+# Sensitivity to both fitting and evaluation samples
+
+Exploratory analysis added in version 3 after seeing the estimates. To assess dependence on training composition as well as the small test set, draw 23 training and eight test participants independently with replacement within their respective partitions. Preserve the whole set of clips and the multiplicity of each person. Re-estimate both training scalers, class weights and the one-copy classifier on each new training sample. Keep the four permutations fixed for raw input comparisons. No tuning. Use 2,000 replicates, seed 64209, shared between the primary MobileNetV3 test (eight copies) and the raw RGB Swin test (two copies). Compare with the original fixed-fit intervals. Report percentile ranges and the fraction satisfying both predicted signs. These are sample-sensitivity summaries, with no assumed frequentist coverage or interpretation as posterior probabilities.
+
+## Additional assessment of the RGB control
+
+After seeing the matched results, apply the same split-wise bootstrap to the difference between the contrasts for the two permutation units, using the fixed holdouts on KTH and IPN. Exclude Weizmann from this refit check because it has overlapping leave-one-person-out training sets. Resample 16 and nine people on KTH, 23 and seven on IPN. Use seed 64210 for KTH and 64211 for IPN and 2,000 draws each. Hold the four random paths fixed. The statistic uses shuffled accuracies alone because the same ordered accuracy enters both contrasts.
