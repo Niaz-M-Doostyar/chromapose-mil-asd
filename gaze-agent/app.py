@@ -2,12 +2,12 @@
 from pathlib import Path
 import json,os,sys,webbrowser
 from http.server import BaseHTTPRequestHandler,HTTPServer
-from agent import registry,outcome
+from agent import registry,interpret
 
 def start():
     from llm import policy,route
     records=registry()
-    models=[policy(s) for s in (615,981)]
+    m,t=policy(8404)
     html=Path('app.html').read_bytes()
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args):pass
@@ -35,8 +35,8 @@ def start():
                 if not isinstance(q,str) or not 1<=len(q.strip())<=320 or '<|' in q:raise ValueError
             except (ValueError,TypeError):return self.send(400,b'{}')
             try:
-                calls=[route(m,t,[req])[0]['call'] for m,t in models]
-                result=outcome(req,*calls,records)
+                call=route(m,t,[req])[0]['call']
+                result=interpret(req,call,records,model_first=True)
                 self.send(200,json.dumps(result,ensure_ascii=False).encode())
             except Exception:
                 self.send(500,b'{}')

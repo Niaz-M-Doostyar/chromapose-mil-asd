@@ -22,7 +22,7 @@ h2{font-size:22px;line-height:1.28;font-weight:640;letter-spacing:-.45px}section
 </section>
 <section class="result" id="output" aria-live="polite"></section>
 </div>
-<footer><p>Each number comes from a fixed statistical calculation. Two trained language adapters and a keyword parser check the request. Agreement can still lead to a wrong answer. Verify the operation and group before using a result.</p><span>Research use only · No diagnosis</span></footer>
+<footer><p>Each number comes from a fixed statistical calculation. A language model proposes a calculation. Rules screen for scope, timing and measurement terms. If you omit the source for a change, the app assumes human coding. The app can still select the wrong operation. Check the result before using it.</p><span>Research use only · No diagnosis</span></footer>
 </main>
 <script>
 const get=id=>document.getElementById(id), out=get('output'), study=get('study'), input=get('query'), btn=get('ask');
@@ -32,11 +32,14 @@ function init(){out.replaceChildren();line('span','Reading the result','label');
 function reset(){get('examples').replaceChildren();input.value=choices[study.value][0];for(const q of choices[study.value]){const a=line('button',q,'sample',get('examples'));a.onclick=()=>{input.value=q;input.focus();init()}}init()}
 study.onchange=reset;input.oninput=init;reset();
 function display(z){out.replaceChildren();if(z.status!=='aggregate'){line('span','No estimate','label');line('h2',z.status==='clarify'?'Clarify the question':'Outside the research scope');line('p',z.message);for(const x of z.interpretations||[])line('div',x,'notice');return}
+if(z.source_note)line('div',z.source_note,'notice');
 line('span','Study estimate · '+z.call,'label');line('h2',z.statistic.charAt(0).toUpperCase()+z.statistic.slice(1));
 line('div',Number(z.estimate).toFixed(z.unit==='count'?0:2)+(z.unit==='count'?'':' '+z.unit),'estimate');
 if(z.child_bootstrap_95_percent)line('p','95% child bootstrap interval from '+z.child_bootstrap_95_percent.map(v=>v.toFixed(2)).join(' to ')+' '+z.unit+'.');
 const box=line('div','','stats');for(const [k,v] of [['Children',z.children],['Comparisons',z.pairs],['Role',z.scope],['Unit',({pp:'Percentage points','pp²':'Squared points','%':'Percent',count:'Count'})[z.unit]]]){const d=line('div',k,'',box);line('strong',v,'',d)}
+if(z.source_note)line('p','The original automated change was '+z.alternate_automated_pp.toFixed(2)+' percentage points.');
 line('p',z.study+'.');line('p','Weighting — '+z.weighting+'.');
+line('p','Model proposal '+z.adapter_proposed+' · Final call '+z.call+' · '+z.selection+'.','label');
 if(z.human_reference_pp!==undefined)line('div','The matched human-coded change was '+z.human_reference_pp.toFixed(2)+' percentage points.','notice');
 if(z.pairs_needing_projection_percent_child_weighted!==undefined)line('p','Child-weighted share needing correction at either time was '+z.pairs_needing_projection_percent_child_weighted.toFixed(2)+'%.');
 }

@@ -10,13 +10,13 @@ def registry():
     with open('tables/registry.csv') as f:records=list(csv.DictReader(f))
     assert len(records)==69
     return {(a['study'],a['call']):a for a in records}
-def outcome(row,u,v,reg):
+def outcome(row,u,v,reg,chosen=None):
     study=row['study']
-    key=decide(row,u,v)
+    key=decide(row,u,v) if chosen is None else chosen
     if key=='X0':
         return {'status':'unsupported','message':'Only aggregate research measurements are available. No individual or clinical inference is supported.'}
     if (study,key) not in reg:
-        options=sorted(set(proposals(row,u,v)))
+        options=sorted(set(proposals(row,u,v))) if chosen is None else []
         alternatives=[reg[study,k]['statistic']+' ('+reg[study,k]['scope']+')' for k in options if (study,k) in reg]
         return {'status':'clarify','message':'Please specify the statistic, measurement source and partner scope. No value was released.','interpretations':alternatives}
     z=reg[study,key]
@@ -37,15 +37,25 @@ def outcome(row,u,v,reg):
     if key[0] in 'CDHEM':
         receipt['pairs_needing_projection_percent_child_weighted']=round(float(reg[study,'C'+key[1]]['value']),4)
     return receipt
+def interpret(row,proposal,reg,default=True,frozen=False,model_first=False):
+    from typed_policy import select
+    from intent import choose
+    from model_first import check
+    key,reason=(check if model_first else select if frozen else choose)(row,proposal,default)
+    z=outcome(row,proposal,proposal,reg,chosen=key)
+    if z['status']=='aggregate':
+        z['selection']=reason
+        z['adapter_proposed']=proposal
+        if reason=='default human':
+            z['source_note']='No source was given. The displayed result uses the human-coded reference. Specify automated or projected for a different source where available.'
+            alt=reg[row['study'],('G' if key[0]=='F' else 'J')+key[1]]
+            z['alternate_automated_pp']=round(float(alt['value']),4)
+    return z
 def answer(rows):
     from llm import policy,route
     reg=registry()
-    calls=[]
-    for seed in [615,981]:
-        m,t=policy(seed)
-        calls.append(route(m,t,rows))
-        del m,t
-    return [outcome(r,u['call'],v['call'],reg) for r,u,v in zip(rows,*calls)]
+    m,t=policy(8404)
+    return [interpret(r,u['call'],reg,model_first=True) for r,u in zip(rows,route(m,t,rows))]
 if __name__=='__main__':
     if len(sys.argv)<3 or sys.argv[1] not in ['tokyo','asd']:
         raise SystemExit('Usage: python agent.py asd "How many distinct children contribute across all roles?"')

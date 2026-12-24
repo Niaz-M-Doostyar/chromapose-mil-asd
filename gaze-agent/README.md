@@ -6,7 +6,9 @@ The scientific question concerns measurement and reporting. The software cannot 
 
 ## What the study tests
 
-* Three small language adapters learn statistical tool selection from synthetic instructions, without clinical observations in their training text. The first two predict an operation and scope. A secondary alternative fits the operation with a consistency penalty. The final exploratory agent checks agreement between two adapter proposals and an explicit parser.
+* We compare the rule-led agent with a final version that gives the trained language model greater discretion. An exhaustive substitution test determines how many outputs can change when the model changes. The final model continues the fourth adapter’s training on earlier requests and errors. A separate experiment uses a local 27B model to read retrieved abstracts for real publication questions.
+
+* The three initial small language adapters learn statistical tool selection from synthetic instructions, without clinical observations in their training text. The first two predict an operation and scope. A secondary alternative fits the operation with a consistency penalty. The initial agreement policy checks agreement between two adapter proposals and an explicit parser.
 * A repeated-measurement audit distinguishes changes in the counted unit, time allocation, measurement source and estimand. The placeholder numeric result of a tool call is only one part of its meaning.
 * Statistical software tests first preserve the study design, then change specific design constraints in synthetic fixtures. The second set of fixtures is exclusively for code testing. No fabricated observation enters an empirical result.
 * Video calibration uses pretrained I3D features and summary measurements. A temporal transformer, a feed-forward model and conventional regressors predict two human-coded proportions. Children stay together across folds.
@@ -49,7 +51,7 @@ The final registry combines 56 ASD-FEAT and 13 Tokyo records. For the geometry a
 
 ## Train the language policy
 
-Question files in prompts/ are intentionally synthetic. Only train.jsonl is passed to model optimisation. The other files support held-out comparisons. The original statistical notes, LANGUAGE-PLAN.md and EXTENSION.md give the sequence of decisions. They are local notes and do not establish prospective registration. Use the supplied files for exact replication. questions.py recreates the initial grammar and scripted challenges. The separate generated sets were created with the local writer scripts and are supplied to avoid changes from re-sampling.
+Question files in prompts/ are intentionally synthetic. The initial models use train.jsonl. The later expand.py script supplements these 1,104 items with 1,440 new instructions. The final replay experiment deliberately reuses the earlier test files for training. The second and third draws never enter a training step. Normalised text overlap is checked after generation. Read the chronology below before interpreting the scores. The original statistical notes, LANGUAGE-PLAN.md and EXTENSION.md give the sequence of decisions. They are local notes and do not establish prospective registration. Use the supplied files for exact replication. questions.py recreates the initial grammar and scripted challenges. The separate generated sets were created with the local writer scripts and are supplied to avoid changes from re-sampling.
 
 ```sh
 .mlx/bin/python loadmodel.py
@@ -62,7 +64,18 @@ Question files in prompts/ are intentionally synthetic. Only train.jsonl is pass
 .venv/bin/python quality.py
 .venv/bin/python integrity.py
 .venv/bin/python witnesses.py
+.mlx/bin/python expand.py
+.mlx/bin/python rescore.py infer
+.venv/bin/python rescore.py score
+.mlx/bin/python adapt.py train
+.mlx/bin/python repeat_eval.py infer
+.venv/bin/python repeat_eval.py score
+.mlx/bin/python adapt.py test
+.venv/bin/python replay_eval.py
+.venv/bin/python influence.py
+.mlx/bin/python confirm_eval.py test
 .venv/bin/python plots.py
+.venv/bin/python -m unittest test_controller
 ```
 
 loadmodel.py uses curl to obtain the pinned [MLX checkpoint](https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/tree/73e3e38d981303bc594367cd910ea6eb48349da8). It downloads weights and tokenizer files only. Subsequent MLX calls are offline. The 0.6B model uses 4-bit quantisation, rank-eight query and value adapters on the last eight layers and tied embedding scores restricted to valid output tokens. This is adapter training with a frozen backbone. The scope-only ablation reuses the primary adapter and parses role expressions directly.
@@ -73,7 +86,7 @@ If regenerating the optional writing sets, paraphrase.py uses the local 27B mode
 
 ## Try the local research prototype
 
-After creating the registry and training both initial adapters, use either of the following.
+After creating the registry and completing the steps through adapt.py train, use either command below.
 
 ```sh
 .mlx/bin/python agent.py asd "What shift in looking toward faces did trained coders record on average, combining every partner code?"
@@ -84,7 +97,7 @@ The second command starts a temporary server on 127.0.0.1 and opens the default 
 
 ## Reading the outputs
 
-The scripts create CSV tables and four figures. Registry and committee reports give the scope, action and reporting unit. Exact agreement is assessed on constructed questions. Precision among released answers must be read alongside coverage. Unanswered requests are never counted as successful numerical answers. Clinical outcomes and diagnosis are outside the prediction targets.
+The scripts create CSV tables and four figures. See final_summary.csv for the full-denominator comparison. The method app refers to the final interactive version. The label deployed in the earlier controller and repeat tables refers to the rule-led predecessor. See proposal_summary.csv for the exact limits imposed by those rules. Registry and committee reports give the scope, action and reporting unit. Exact agreement is assessed on constructed questions. Precision among released answers must be read alongside coverage. Unanswered requests are never counted as successful numerical answers. Clinical outcomes and diagnosis are outside the prediction targets.
 
 Use the statistical study with attribution to Liaqat et al., [ASD-FEAT preprint](https://arxiv.org/abs/2610.04051) and [dataset DOI](https://doi.org/10.5281/zenodo.22261227), and Hagihara et al., [infant gaze comparison](https://doi.org/10.3758/s13428-026-03040-x) and [data DOI](https://doi.org/10.17605/OSF.IO/HPRC2).
 
@@ -109,9 +122,61 @@ For a new study, obtain appropriate permissions and use a separate private works
 
 ## Runtime procedure
 
-1. Select the study from the interface and read the question. Reject invalid input.
-2. Constrain each adapter to the operation vocabulary. Generate its suggested operation and argument. Override partner scope using explicit role terms for the final agreement check.
-3. Compute a third proposal using the lexical rules. Apply the research-scope filter.
-4. Return an unsupported response for a blocked request. Defer without an estimate on disagreement or a missing registry key.
-5. For an accepted call, look up the precomputed aggregate and report the operation, unit, number of people and comparisons, weighting and any available uncertainty. For automated changes display the corresponding reference when available.
-6. Evaluate exact operation and scope separately from numerical agreement. Check whether different operations collide on the observed data, native simulations and deliberately altered software-test designs.
+1. Choose a study and enter a single group-level question. Invalid requests and requests for an individual assessment are outside the interface.
+2. Adapter 8404 proposes an operation and a role. The app uses the trained operation, reads the partner from the text and applies the explicit count, source, interval and scope checks in model_first.py. An unresolved request may lead to a clarification or refusal. The full earlier rule-led decision logic in intent.py is retained for the ablation experiments.
+3. If the source is omitted from a simple share change, the app displays the human reference and names this assumption. It gives the original automated estimate for comparison. The no-default analysis counts each such request as a miss.
+4. A registered call supplies the estimate, units, denominators and uncertainty where available. A person must verify the measurement, scope and applicability.
+
+## Development and evaluation sequence
+
+The project has no public preregistration. The design notes and checksum lists are local records. The primary outcome is exact operation and role agreement across every labelled question. Invalid calls, clarifications and refusals are misses on supported requests. Synthetic prompts were written from the tool definitions and their assigned labels may be incomplete or inconsistent.
+
+| Phase | Files used | Interpretation |
+|---|---|---|
+| Original | challenge, paraphrases, new | 599 supported and 40 unsupported items. These were available when the rules and expanded training set were designed. |
+| Draw 1 | fresh | First frozen controller check. Later used for rule revisions and replay training. |
+| Draw 2 | replicate | Primary comparison of replay training and the influence of rule overrides. Available when designing the final application. |
+| Draw 3 | confirm | Evaluation of the fixed application and replay adapter. No training or rule changes from this draw. |
+
+Each draw has 168 ASD-FEAT and 52 Tokyo requests from the same local writer with new seeds. The fixed files are the benchmark. To resample in a separate scratch copy, use fresh.py, repeat_writer.py or confirm_writer.py with an empty corresponding output path. The scripts resume after the last completed operation. Regeneration can change individual questions even with the recorded seed.
+
+The training program adapt.py reuses the previous 859 requests, adds two presentations of each of the expanded model’s errors, samples 1,008 earlier instructions, and creates 208 Tokyo-style examples. The model has access to no participant records. The reported comparison uses the complete second draw and also excludes normalised training repeats in a sensitivity analysis. The final audit checks exposure to earlier evaluation texts separately. Program influence.py enumerates every possible two-token proposal permitted by the decoder, including unsupported messages. It computes exact upper and lower bounds for the rule-led agent, keeping each user request fixed.
+
+The local design records are FROZEN.md, REPLICATION.md and CONFIRMATION.md. The corresponding checksum files include private weight digests for run identification. Fitted weights are excluded from the repository.
+
+## Literature validation
+
+This separate optional research run uses a locally running 27B reader. It is not a general-purpose clinical service. The public repository includes bibliographic identifiers and scripts for this part. Public abstracts and the original questions and answers stay in iteration/private. Observe each provider’s terms. The question sources are the [BioASQ derivative](https://huggingface.co/datasets/enelpol/rag-mini-bioasq-with-metadata/tree/d197a40e378bca542b342e6a9fd8b58f3311e72c) and the [expert-labelled PubMedQA data](https://github.com/pubmedqa/pubmedqa). The [Europe PMC API](https://europepmc.org/RestfulWebService) supplies the abstracts. Metadata may change. The procedure requires curl with compressed-transfer support. Use a separate Python 3.13 environment for DuckDB.
+
+```sh
+uv venv --python 3.13 .reader
+uv pip install --python .reader/bin/python duckdb==2.0.1
+.reader/bin/python literature_data.py
+.venv/bin/python literature.py index
+.mlx/bin/python literature.py read
+.venv/bin/python literature.py score
+.mlx/bin/python outside.py
+.reader/bin/python domain_control.py get
+.mlx/bin/python domain_control.py evaluate
+.reader/bin/python temporal_control.py get
+.mlx/bin/python temporal_control.py assess
+.mlx/bin/python repeat_eval.py negative
+.reader/bin/python exam.py get
+.mlx/bin/python exam.py infer
+.venv/bin/python exam.py score
+.mlx/bin/python confirm_eval.py prior
+.venv/bin/python confirm_eval.py score
+.venv/bin/python endpoint_audit.py
+.venv/bin/python scope_audit.py enumerate
+.mlx/bin/python scope_audit.py infer
+.venv/bin/python scope_audit.py score
+.venv/bin/python validate_results.py
+```
+
+The linked-document test deliberately includes the cited studies in the candidate collection. It measures ranking in that collection. A retrieved paper may support only part of an answer. Finding one linked paper differs from recovering all linked evidence, and both differ from producing a factually accurate synthesis. The model sees the question and up to five retrieved abstracts. PubMedQA uses the supplied context without its concluding answer. Literature response text and downloaded abstracts are deliberately excluded from the source release. An exact string or token overlap score does not establish factual correctness.
+
+The separate title test links question-form article titles to abstract bodies. Program outside.py asks whether the statistical agent mistakenly issues a numerical estimate for these unrelated questions. Program domain_control.py contrasts the later release check with the frozen version on two disjoint publication periods. Neither benchmark provides independent clinician validation of the statistical registry. Confirmatory evidence requires independent users who agree on the intended analyses before inference.
+
+Program temporal_control.py uses an additional 2010–2015 period. The confirm_eval.py steps reproduce the outcome tables for the app. The scope audit needs the literature files. For each unrelated question the audit evaluates every permissible proposal. It only runs the replay adapter on the CPU when some proposal could release a number. Empty proposals in this table denote an exhaustive check that no possible proposal can return a result. The CPU and GPU may round differently. The separate examination experiment uses the [MedMCQA release](https://huggingface.co/datasets/openlifescienceai/medmcqa/tree/91c6572c454088bf71b679ad90aa8dffcd0d5868). It checks agreement with the single supplied answer index, even when the metadata say multi. All matching items came from the published training split. This is a benchmark comparison, with possible pretraining exposure. It cannot measure the correctness of narrative research answers.
+
+The data providers retain their terms. The literature scripts cache external documents in iteration/private and write derived counts and item identifiers into tables. Keep those caches private. Do not use generated answers for health decisions.

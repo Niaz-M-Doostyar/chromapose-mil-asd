@@ -74,10 +74,10 @@ def route(m,t,rows):
             single=f=='X' or q['study']=='tokyo'
             pred.append({'call':f+str(0 if single else bi),'confidence':v*(1 if single else w)})
     return pred
-def train(m,t,seed):
+def train(m,t,seed,data=None):
     letters,nums=choices(t)
-    data=read('prompts/train.jsonl')
-    assert len(data)==1104
+    if data is None:data=read("prompts/train.jsonl")
+    assert len(data) in (1104,2544)
     il=np.array([LETTERS.index(r['gold'][0]) for r in data],dtype=np.int32)
     js=mx.array([int(r['gold'][1]) for r in data])
     ks=mx.array(il)

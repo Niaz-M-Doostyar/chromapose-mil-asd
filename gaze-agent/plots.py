@@ -56,35 +56,34 @@ ax.set_xticks(np.arange(.5,len(splits),1),minor=True);ax.set_yticks(np.arange(.5
 ax.grid(which='minor',color='white',lw=1.8);ax.tick_params(which='minor',length=0)
 for sp in ax.spines.values():sp.set_visible(False)
 save(f,2)
-com=read('committee')
-cov=read('coverage')
-f,(u,v)=plt.subplots(2,1,figsize=(6.05,4.55),gridspec_kw={'height_ratios':[1,1],'hspace':.86})
-splits=['primary','paraphrase','new writer','transfer'];labs=['Rewritten','27B writer','20B writer','Tokyo']
-a=com[com.method=='Unanimity'].set_index('set').loc[splits]
-yy=np.arange(4)[::-1]
-left=np.zeros(len(a))
-for k,c,t in [('right',green,'Correct'),('wrong',orange,'Incorrect'),('withheld',pale,'No estimate')]:
-    x=(a[k] if k in a else a.refused+a.deferred+a.invalid).values
-    w=x/a.n.values*100
-    u.barh(yy,w,.62,left=left,color=c,label=t)
-    for j,(start,s,n0) in enumerate(zip(left,w,x)):
-        if s>8:u.text(start+s/2,yy[j],str(n0),ha='center',va='center',color=ink if k=='withheld' else 'white',fontsize=8.2,fontweight='bold')
-    left+=w
-grid(u);u.set_xlim(0,100);u.set_yticks(yy,labs);u.set_xticks(np.arange(0,101,20),[str(k)+'%' for k in range(0,101,20)])
-u.set_title('a   Outcomes across all supported questions')
-u.legend(loc='lower center',bbox_to_anchor=(.50,-.43),ncol=3,frameon=False,fontsize=7.7)
-grid(v)
-for j,s in enumerate(splits):
-    x=cov[cov['set']==s].set_index('model')
-    vals=x.loc[['Confidence','Unanimity'],'fraction'].values*100
-    v.plot(vals,[yy[j]]*2,color='#AEC0C8',lw=1.6,zorder=1)
-    for m,(t,c,mk) in enumerate([('Confidence rank',blue,'s'),('Unanimity',green,'o')]):
-        v.scatter(vals[m],yy[j],marker=mk,s=32,color=c,zorder=3,label=t if not j else None)
-    v.text(101.3,yy[j],str(int(x.loc['Unanimity','accepted']))+' shown',va='center',color=gray,fontsize=7.7)
-v.set_xlim(60,109);v.set_xticks([60,70,80,90,100],['60%','70%','80%','90%','100%']);v.set_yticks(yy,labs);v.set_ylim(-.43,3.43)
-v.set_title('b   Correct among answers at the same volume')
-v.legend(loc='lower center',bbox_to_anchor=(.50,-.43),ncol=2,frameon=False,fontsize=7.7)
+z=read('replay_summary')
+s=read('proposal_summary').set_index('sample').loc['draw2']
+f,(u,v)=plt.subplots(2,1,figsize=(6.08,3.48),gridspec_kw={'height_ratios':[1.5,1],'hspace':.88})
+grid(u)
+g=z.set_index(['split','mode'])
+ticks=['Model alone','Model with rules','Model alone','Model with rules']
+for j,(name,mode) in enumerate([('all','alone'),('all','controller'),('unseen','alone'),('unseen','controller')]):
+    q=g.loc[(name,mode)]
+    yy=3-j
+    for k,label,offset,colour in [('before','Before replay',.15,blue),('after','After replay',-.15,green)]:
+        u.barh(yy+offset,100*q[k]/q.n,.25,color=colour,label=label if not j else None)
+        u.text(100*q[k]/q.n+1.0,yy+offset,str(int(q[k]))+' / '+str(int(q.n)),va='center',fontsize=7.3)
+u.set_xlim(0,121);u.set_yticks([3,2,1,0],['All, model alone','All, with rules','Unseen, model alone','Unseen, with rules'])
+u.set_xticks([0,25,50,75,100],['0','25','50','75','100%'])
+u.set_title('a   Exact operation and scope on the second draw')
+u.legend(loc='lower center',bbox_to_anchor=(.45,-.44),ncol=2,frameon=False,fontsize=7.6)
+u.axhline(1.5,color=gray,ls=':',lw=.7)
+v.axis('off');v.set_xlim(0,220);v.set_ylim(0,1)
+v.set_title('b   Can changing the proposed call alter the result?',pad=5)
+offset=0
+for val,colour in [(s['floor'],green),(s['constant']-s['floor'],orange),(s.n-s['constant'],blue)]:
+    v.barh(.68,val,.34,left=offset,color=colour)
+    offset+=val
+for i,(label,num,colour) in enumerate([('Fixed, correct',s['floor'],green),('Fixed, incorrect',s['constant']-s['floor'],orange),('Model can alter',s.n-s['constant'],blue)]):
+    v.text(i*76,.29,str(int(num)),fontsize=11,weight='bold',color=colour,va='center')
+    v.text(i*76,.055,label,fontsize=8,va='center')
 save(f,3)
+yy=np.arange(4)[::-1]
 f,(u,v)=plt.subplots(2,1,figsize=(6.08,4.75),gridspec_kw={'hspace':.85})
 grid(u);u.axvline(0,color=gray,lw=.85,ls='--')
 for k,c,shape,t,shift in [('F',green,'o','Human reference',.14),('G',orange,'s','Automated',-.14)]:
