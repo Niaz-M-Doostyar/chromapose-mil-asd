@@ -1,0 +1,1104 @@
+{"gold": "A1", "question": "number of unique children with data at both visits examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — number of unique children with data at both visits.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "how many different children contribute examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — how many different children contribute.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "count participants with a matched observation examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — count participants with a matched observation.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "how many individuals are in the analysis examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — how many individuals are in the analysis.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "number of children counting each once examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — number of children counting each once.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "how many infants have paired observations examiner only?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "for the examiner, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "Please report this with the examiner as partner — how many infants have paired observations.", "study": "asd", "set": "train"}
+{"gold": "A1", "question": "For 12 to 24 months in examiner sessions, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "number of unique children with data at both visits Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — number of unique children with data at both visits.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "how many different children contribute Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — how many different children contribute.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "count participants with a matched observation Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — count participants with a matched observation.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "how many individuals are in the analysis Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — how many individuals are in the analysis.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "number of children counting each once Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — number of children counting each once.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "how many infants have paired observations Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "for the first parent, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "Please report this with Parent1 as partner — how many infants have paired observations.", "study": "asd", "set": "train"}
+{"gold": "A2", "question": "For 12 to 24 months in Parent1 sessions, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "number of unique children with data at both visits Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — number of unique children with data at both visits.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, number of unique children with data at both visits?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "how many different children contribute Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — how many different children contribute.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, how many different children contribute?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "count participants with a matched observation Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — count participants with a matched observation.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, count participants with a matched observation?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "how many individuals are in the analysis Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — how many individuals are in the analysis.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, how many individuals are in the analysis?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "number of children counting each once Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — number of children counting each once.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, number of children counting each once?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "how many infants have paired observations Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "for the second parent, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "Please report this with Parent2 as partner — how many infants have paired observations.", "study": "asd", "set": "train"}
+{"gold": "A3", "question": "For 12 to 24 months in Parent2 sessions, how many infants have paired observations?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "number of matched role pairs all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — number of matched role pairs.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "how many paired recordings are there all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — how many paired recordings are there.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "count the comparisons including multiple roles per child all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — count the comparisons including multiple roles per child.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "how many matched child and role observations all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — how many matched child and role observations.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "number of visit pairs all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — number of visit pairs.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "how many role specific comparisons entered the analysis all roles together?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "pooled across roles, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "Please report this over all partners — how many role specific comparisons entered the analysis.", "study": "asd", "set": "train"}
+{"gold": "B0", "question": "For 12 to 24 months with children equally weighted across roles, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "number of matched role pairs Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — number of matched role pairs.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "how many paired recordings are there Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — how many paired recordings are there.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "count the comparisons including multiple roles per child Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — count the comparisons including multiple roles per child.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "how many matched child and role observations Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — how many matched child and role observations.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "number of visit pairs Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — number of visit pairs.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "how many role specific comparisons entered the analysis Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "for the first parent, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "Please report this with Parent1 as partner — how many role specific comparisons entered the analysis.", "study": "asd", "set": "train"}
+{"gold": "B2", "question": "For 12 to 24 months in Parent1 sessions, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "number of matched role pairs Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — number of matched role pairs.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, number of matched role pairs?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "how many paired recordings are there Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — how many paired recordings are there.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, how many paired recordings are there?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "count the comparisons including multiple roles per child Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — count the comparisons including multiple roles per child.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, count the comparisons including multiple roles per child?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "how many matched child and role observations Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — how many matched child and role observations.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, how many matched child and role observations?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "number of visit pairs Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — number of visit pairs.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, number of visit pairs?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "how many role specific comparisons entered the analysis Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "for the second parent, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "Please report this with Parent2 as partner — how many role specific comparisons entered the analysis.", "study": "asd", "set": "train"}
+{"gold": "B3", "question": "For 12 to 24 months in Parent2 sessions, how many role specific comparisons entered the analysis?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "percent of pairs above the budget at one or both visits all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — percent of pairs above the budget at one or both visits.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "how often do the two automated gaze shares sum to over one at either visit all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — how often do the two automated gaze shares sum to over one at either visit.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "percentage with excess time at least once all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — percentage with excess time at least once.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "share of pairs with any total above 100 percent all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — share of pairs with any total above 100 percent.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "fraction of comparisons needing any time correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — fraction of comparisons needing any time correction.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "how often is the time budget violated at either measurement all roles together?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "pooled across roles, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "Please report this over all partners — how often is the time budget violated at either measurement.", "study": "asd", "set": "train"}
+{"gold": "C0", "question": "For 12 to 24 months with children equally weighted across roles, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "percent of pairs above the budget at one or both visits examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — percent of pairs above the budget at one or both visits.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "how often do the two automated gaze shares sum to over one at either visit examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — how often do the two automated gaze shares sum to over one at either visit.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "percentage with excess time at least once examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — percentage with excess time at least once.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "share of pairs with any total above 100 percent examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — share of pairs with any total above 100 percent.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "fraction of comparisons needing any time correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — fraction of comparisons needing any time correction.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "how often is the time budget violated at either measurement examiner only?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "for the examiner, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "Please report this with the examiner as partner — how often is the time budget violated at either measurement.", "study": "asd", "set": "train"}
+{"gold": "C1", "question": "For 12 to 24 months in examiner sessions, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "percent of pairs above the budget at one or both visits Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — percent of pairs above the budget at one or both visits.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, percent of pairs above the budget at one or both visits?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "how often do the two automated gaze shares sum to over one at either visit Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — how often do the two automated gaze shares sum to over one at either visit.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, how often do the two automated gaze shares sum to over one at either visit?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "percentage with excess time at least once Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — percentage with excess time at least once.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, percentage with excess time at least once?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "share of pairs with any total above 100 percent Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — share of pairs with any total above 100 percent.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, share of pairs with any total above 100 percent?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "fraction of comparisons needing any time correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — fraction of comparisons needing any time correction.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, fraction of comparisons needing any time correction?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "how often is the time budget violated at either measurement Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "for the second parent, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "Please report this with Parent2 as partner — how often is the time budget violated at either measurement.", "study": "asd", "set": "train"}
+{"gold": "C3", "question": "For 12 to 24 months in Parent2 sessions, how often is the time budget violated at either measurement?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "percentage without a simultaneous guarantee all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — percentage without a simultaneous guarantee.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "fraction of comparisons where protecting change and visits together is impossible all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — fraction of comparisons where protecting change and visits together is impossible.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "how often can no correction guarantee all three errors all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — how often can no correction guarantee all three errors.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "percent of pairs that cannot be certified all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — percent of pairs that cannot be certified.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "proportion without a universally safe correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — proportion without a universally safe correction.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "how common is failure of the joint guarantee all roles together?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "pooled across roles, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "Please report this over all partners — how common is failure of the joint guarantee.", "study": "asd", "set": "train"}
+{"gold": "D0", "question": "For 12 to 24 months with children equally weighted across roles, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "percentage without a simultaneous guarantee examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — percentage without a simultaneous guarantee.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "fraction of comparisons where protecting change and visits together is impossible examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — fraction of comparisons where protecting change and visits together is impossible.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "how often can no correction guarantee all three errors examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — how often can no correction guarantee all three errors.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "percent of pairs that cannot be certified examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — percent of pairs that cannot be certified.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "proportion without a universally safe correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — proportion without a universally safe correction.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "how common is failure of the joint guarantee examiner only?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "for the examiner, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "Please report this with the examiner as partner — how common is failure of the joint guarantee.", "study": "asd", "set": "train"}
+{"gold": "D1", "question": "For 12 to 24 months in examiner sessions, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "percentage without a simultaneous guarantee Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — percentage without a simultaneous guarantee.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, percentage without a simultaneous guarantee?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "fraction of comparisons where protecting change and visits together is impossible Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — fraction of comparisons where protecting change and visits together is impossible.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, fraction of comparisons where protecting change and visits together is impossible?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "how often can no correction guarantee all three errors Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — how often can no correction guarantee all three errors.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, how often can no correction guarantee all three errors?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "percent of pairs that cannot be certified Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — percent of pairs that cannot be certified.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, percent of pairs that cannot be certified?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "proportion without a universally safe correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — proportion without a universally safe correction.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, proportion without a universally safe correction?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "how common is failure of the joint guarantee Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "for the first parent, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "Please report this with Parent1 as partner — how common is failure of the joint guarantee.", "study": "asd", "set": "train"}
+{"gold": "D2", "question": "For 12 to 24 months in Parent1 sessions, how common is failure of the joint guarantee?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "count how often projection makes change worse examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — count how often projection makes change worse.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "number of comparisons with increased change error after projection examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — number of comparisons with increased change error after projection.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "how many pairs are harmed by correcting the visits separately examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — how many pairs are harmed by correcting the visits separately.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "how many projected pairs lose agreement on change examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — how many projected pairs lose agreement on change.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "count the cases with worse joint change after nearest correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — count the cases with worse joint change after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "in how many cases does projection increase the error of change examiner only?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "for the examiner, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "Please report this with the examiner as partner — in how many cases does projection increase the error of change.", "study": "asd", "set": "train"}
+{"gold": "E1", "question": "For 12 to 24 months in examiner sessions, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "count how often projection makes change worse Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — count how often projection makes change worse.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "number of comparisons with increased change error after projection Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — number of comparisons with increased change error after projection.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "how many pairs are harmed by correcting the visits separately Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — how many pairs are harmed by correcting the visits separately.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "how many projected pairs lose agreement on change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — how many projected pairs lose agreement on change.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "count the cases with worse joint change after nearest correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — count the cases with worse joint change after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "in how many cases does projection increase the error of change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "for the first parent, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "Please report this with Parent1 as partner — in how many cases does projection increase the error of change.", "study": "asd", "set": "train"}
+{"gold": "E2", "question": "For 12 to 24 months in Parent1 sessions, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "count how often projection makes change worse Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — count how often projection makes change worse.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, count how often projection makes change worse?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "number of comparisons with increased change error after projection Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — number of comparisons with increased change error after projection.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, number of comparisons with increased change error after projection?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "how many pairs are harmed by correcting the visits separately Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — how many pairs are harmed by correcting the visits separately.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, how many pairs are harmed by correcting the visits separately?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "how many projected pairs lose agreement on change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — how many projected pairs lose agreement on change.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, how many projected pairs lose agreement on change?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "count the cases with worse joint change after nearest correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — count the cases with worse joint change after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, count the cases with worse joint change after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "in how many cases does projection increase the error of change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "for the second parent, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "Please report this with Parent2 as partner — in how many cases does projection increase the error of change.", "study": "asd", "set": "train"}
+{"gold": "E3", "question": "For 12 to 24 months in Parent2 sessions, in how many cases does projection increase the error of change?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "mean manual face change all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — mean manual face change.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "average human coded change in face looking all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — average human coded change in face looking.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "how did the face share change according to human observers all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — how did the face share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "mean difference across visits in expert face estimates all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — mean difference across visits in expert face estimates.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "change in looking at faces from the human reference all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — change in looking at faces from the human reference.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "average change in observer coded face time all roles together?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "pooled across roles, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "Please report this over all partners — average change in observer coded face time.", "study": "asd", "set": "train"}
+{"gold": "F0", "question": "For 12 to 24 months with children equally weighted across roles, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "mean manual face change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — mean manual face change.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "average human coded change in face looking Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — average human coded change in face looking.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "how did the face share change according to human observers Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — how did the face share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "mean difference across visits in expert face estimates Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — mean difference across visits in expert face estimates.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "change in looking at faces from the human reference Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — change in looking at faces from the human reference.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "average change in observer coded face time Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "for the first parent, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "Please report this with Parent1 as partner — average change in observer coded face time.", "study": "asd", "set": "train"}
+{"gold": "F2", "question": "For 12 to 24 months in Parent1 sessions, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "mean manual face change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — mean manual face change.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, mean manual face change?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "average human coded change in face looking Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — average human coded change in face looking.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, average human coded change in face looking?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "how did the face share change according to human observers Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — how did the face share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, how did the face share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "mean difference across visits in expert face estimates Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — mean difference across visits in expert face estimates.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, mean difference across visits in expert face estimates?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "change in looking at faces from the human reference Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — change in looking at faces from the human reference.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, change in looking at faces from the human reference?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "average change in observer coded face time Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "for the second parent, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "Please report this with Parent2 as partner — average change in observer coded face time.", "study": "asd", "set": "train"}
+{"gold": "F3", "question": "For 12 to 24 months in Parent2 sessions, average change in observer coded face time?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "mean automated face change all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — mean automated face change.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "average uncorrected change in face looking all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — average uncorrected change in face looking.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "how did original machine face time change all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — how did original machine face time change.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "average face difference between visits from the raw detector all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — average face difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "change in the face share from automation before correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — change in the face share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "mean change in machine measured face time all roles together?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "pooled across roles, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "Please report this over all partners — mean change in machine measured face time.", "study": "asd", "set": "train"}
+{"gold": "G0", "question": "For 12 to 24 months with children equally weighted across roles, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "mean automated face change examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — mean automated face change.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "average uncorrected change in face looking examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — average uncorrected change in face looking.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "how did original machine face time change examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — how did original machine face time change.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "average face difference between visits from the raw detector examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — average face difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "change in the face share from automation before correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — change in the face share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "mean change in machine measured face time examiner only?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "for the examiner, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "Please report this with the examiner as partner — mean change in machine measured face time.", "study": "asd", "set": "train"}
+{"gold": "G1", "question": "For 12 to 24 months in examiner sessions, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "mean automated face change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — mean automated face change.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, mean automated face change?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "average uncorrected change in face looking Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — average uncorrected change in face looking.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, average uncorrected change in face looking?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "how did original machine face time change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — how did original machine face time change.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, how did original machine face time change?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "average face difference between visits from the raw detector Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — average face difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, average face difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "change in the face share from automation before correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — change in the face share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, change in the face share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "mean change in machine measured face time Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "for the second parent, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "Please report this with Parent2 as partner — mean change in machine measured face time.", "study": "asd", "set": "train"}
+{"gold": "G3", "question": "For 12 to 24 months in Parent2 sessions, mean change in machine measured face time?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "mean projected face change all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — mean projected face change.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "average change in face looking after projection all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — average change in face looking after projection.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "how did corrected face time change all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — how did corrected face time change.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "mean face difference between visits after nearest correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — mean face difference between visits after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "change in the face share after projecting both visits all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — change in the face share after projecting both visits.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "average face change from the projected estimates all roles together?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "pooled across roles, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "Please report this over all partners — average face change from the projected estimates.", "study": "asd", "set": "train"}
+{"gold": "H0", "question": "For 12 to 24 months with children equally weighted across roles, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "mean projected face change examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — mean projected face change.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "average change in face looking after projection examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — average change in face looking after projection.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "how did corrected face time change examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — how did corrected face time change.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "mean face difference between visits after nearest correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — mean face difference between visits after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "change in the face share after projecting both visits examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — change in the face share after projecting both visits.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "average face change from the projected estimates examiner only?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "for the examiner, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "Please report this with the examiner as partner — average face change from the projected estimates.", "study": "asd", "set": "train"}
+{"gold": "H1", "question": "For 12 to 24 months in examiner sessions, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "mean projected face change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — mean projected face change.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, mean projected face change?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "average change in face looking after projection Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — average change in face looking after projection.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, average change in face looking after projection?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "how did corrected face time change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — how did corrected face time change.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, how did corrected face time change?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "mean face difference between visits after nearest correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — mean face difference between visits after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, mean face difference between visits after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "change in the face share after projecting both visits Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — change in the face share after projecting both visits.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, change in the face share after projecting both visits?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "average face change from the projected estimates Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "for the first parent, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "Please report this with Parent1 as partner — average face change from the projected estimates.", "study": "asd", "set": "train"}
+{"gold": "H2", "question": "For 12 to 24 months in Parent1 sessions, average face change from the projected estimates?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "mean manual object change examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — mean manual object change.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "average human coded change in object looking examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — average human coded change in object looking.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "how did the object share change according to human observers examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — how did the object share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "mean difference across visits in expert object estimates examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — mean difference across visits in expert object estimates.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "change in looking at objects from the human reference examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — change in looking at objects from the human reference.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "average change in observer coded object time examiner only?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "for the examiner, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "Please report this with the examiner as partner — average change in observer coded object time.", "study": "asd", "set": "train"}
+{"gold": "I1", "question": "For 12 to 24 months in examiner sessions, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "mean manual object change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — mean manual object change.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "average human coded change in object looking Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — average human coded change in object looking.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "how did the object share change according to human observers Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — how did the object share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "mean difference across visits in expert object estimates Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — mean difference across visits in expert object estimates.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "change in looking at objects from the human reference Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — change in looking at objects from the human reference.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "average change in observer coded object time Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "for the first parent, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "Please report this with Parent1 as partner — average change in observer coded object time.", "study": "asd", "set": "train"}
+{"gold": "I2", "question": "For 12 to 24 months in Parent1 sessions, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "mean manual object change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — mean manual object change.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, mean manual object change?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "average human coded change in object looking Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — average human coded change in object looking.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, average human coded change in object looking?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "how did the object share change according to human observers Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — how did the object share change according to human observers.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, how did the object share change according to human observers?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "mean difference across visits in expert object estimates Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — mean difference across visits in expert object estimates.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, mean difference across visits in expert object estimates?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "change in looking at objects from the human reference Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — change in looking at objects from the human reference.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, change in looking at objects from the human reference?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "average change in observer coded object time Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "for the second parent, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "Please report this with Parent2 as partner — average change in observer coded object time.", "study": "asd", "set": "train"}
+{"gold": "I3", "question": "For 12 to 24 months in Parent2 sessions, average change in observer coded object time?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "mean automated object change all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — mean automated object change.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "average uncorrected change in object looking all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — average uncorrected change in object looking.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "how did original machine object time change all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — how did original machine object time change.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "average object difference between visits from the raw detector all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — average object difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "change in the object share from automation before correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — change in the object share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "mean change in machine measured object time all roles together?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "pooled across roles, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "Please report this over all partners — mean change in machine measured object time.", "study": "asd", "set": "train"}
+{"gold": "J0", "question": "For 12 to 24 months with children equally weighted across roles, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "mean automated object change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — mean automated object change.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "average uncorrected change in object looking Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — average uncorrected change in object looking.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "how did original machine object time change Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — how did original machine object time change.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "average object difference between visits from the raw detector Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — average object difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "change in the object share from automation before correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — change in the object share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "mean change in machine measured object time Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "for the first parent, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "Please report this with Parent1 as partner — mean change in machine measured object time.", "study": "asd", "set": "train"}
+{"gold": "J2", "question": "For 12 to 24 months in Parent1 sessions, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "mean automated object change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — mean automated object change.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, mean automated object change?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "average uncorrected change in object looking Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — average uncorrected change in object looking.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, average uncorrected change in object looking?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "how did original machine object time change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — how did original machine object time change.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, how did original machine object time change?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "average object difference between visits from the raw detector Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — average object difference between visits from the raw detector.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, average object difference between visits from the raw detector?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "change in the object share from automation before correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — change in the object share from automation before correction.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, change in the object share from automation before correction?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "mean change in machine measured object time Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "for the second parent, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "Please report this with Parent2 as partner — mean change in machine measured object time.", "study": "asd", "set": "train"}
+{"gold": "J3", "question": "For 12 to 24 months in Parent2 sessions, mean change in machine measured object time?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "signed bias of automated face change all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — signed bias of automated face change.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "average error in face change with its sign all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — average error in face change with its sign.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "machine minus manual change for face looking all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — machine minus manual change for face looking.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "by how much does the detector overstate face change all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — by how much does the detector overstate face change.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "mean signed error of the raw face difference all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — mean signed error of the raw face difference.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "bias in facial looking change before correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "pooled across roles, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "Please report this over all partners — bias in facial looking change before correction.", "study": "asd", "set": "train"}
+{"gold": "K0", "question": "For 12 to 24 months with children equally weighted across roles, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "signed bias of automated face change examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — signed bias of automated face change.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "average error in face change with its sign examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — average error in face change with its sign.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "machine minus manual change for face looking examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — machine minus manual change for face looking.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "by how much does the detector overstate face change examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — by how much does the detector overstate face change.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "mean signed error of the raw face difference examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — mean signed error of the raw face difference.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "bias in facial looking change before correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "for the examiner, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "Please report this with the examiner as partner — bias in facial looking change before correction.", "study": "asd", "set": "train"}
+{"gold": "K1", "question": "For 12 to 24 months in examiner sessions, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "signed bias of automated face change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — signed bias of automated face change.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, signed bias of automated face change?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "average error in face change with its sign Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — average error in face change with its sign.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, average error in face change with its sign?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "machine minus manual change for face looking Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — machine minus manual change for face looking.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, machine minus manual change for face looking?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "by how much does the detector overstate face change Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — by how much does the detector overstate face change.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, by how much does the detector overstate face change?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "mean signed error of the raw face difference Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — mean signed error of the raw face difference.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, mean signed error of the raw face difference?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "bias in facial looking change before correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "for the second parent, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "Please report this with Parent2 as partner — bias in facial looking change before correction.", "study": "asd", "set": "train"}
+{"gold": "K3", "question": "For 12 to 24 months in Parent2 sessions, bias in facial looking change before correction?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "raw joint change MSE all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — raw joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "mean joint squared change error for the original machine all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — mean joint squared change error for the original machine.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "how large is the uncorrected two channel MSE all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — how large is the uncorrected two channel MSE.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "average squared error summed over both changes before correction all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — average squared error summed over both changes before correction.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "joint change loss of the raw detector all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — joint change loss of the raw detector.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "mean sum of squared change errors from automation all roles together?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "pooled across roles, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "Please report this over all partners — mean sum of squared change errors from automation.", "study": "asd", "set": "train"}
+{"gold": "L0", "question": "For 12 to 24 months with children equally weighted across roles, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "raw joint change MSE examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — raw joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "mean joint squared change error for the original machine examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — mean joint squared change error for the original machine.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "how large is the uncorrected two channel MSE examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — how large is the uncorrected two channel MSE.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "average squared error summed over both changes before correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — average squared error summed over both changes before correction.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "joint change loss of the raw detector examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — joint change loss of the raw detector.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "mean sum of squared change errors from automation examiner only?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "for the examiner, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "Please report this with the examiner as partner — mean sum of squared change errors from automation.", "study": "asd", "set": "train"}
+{"gold": "L1", "question": "For 12 to 24 months in examiner sessions, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "raw joint change MSE Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — raw joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, raw joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "mean joint squared change error for the original machine Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — mean joint squared change error for the original machine.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, mean joint squared change error for the original machine?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "how large is the uncorrected two channel MSE Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — how large is the uncorrected two channel MSE.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, how large is the uncorrected two channel MSE?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "average squared error summed over both changes before correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — average squared error summed over both changes before correction.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, average squared error summed over both changes before correction?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "joint change loss of the raw detector Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — joint change loss of the raw detector.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, joint change loss of the raw detector?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "mean sum of squared change errors from automation Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "for the first parent, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "Please report this with Parent1 as partner — mean sum of squared change errors from automation.", "study": "asd", "set": "train"}
+{"gold": "L2", "question": "For 12 to 24 months in Parent1 sessions, mean sum of squared change errors from automation?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "joint change MSE gain after projection examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — joint change MSE gain after projection.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "drop in squared change loss from projecting the visits examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — drop in squared change loss from projecting the visits.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "how much does projection reduce average joint change error examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — how much does projection reduce average joint change error.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "original minus projected MSE of both changes examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — original minus projected MSE of both changes.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "mean joint loss reduction after nearest correction examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — mean joint loss reduction after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "improvement in squared change error with projection examiner only?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "for the examiner, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "Please report this with the examiner as partner — improvement in squared change error with projection.", "study": "asd", "set": "train"}
+{"gold": "M1", "question": "For 12 to 24 months in examiner sessions, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "joint change MSE gain after projection Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — joint change MSE gain after projection.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "drop in squared change loss from projecting the visits Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — drop in squared change loss from projecting the visits.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "how much does projection reduce average joint change error Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — how much does projection reduce average joint change error.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "original minus projected MSE of both changes Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — original minus projected MSE of both changes.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "mean joint loss reduction after nearest correction Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — mean joint loss reduction after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "improvement in squared change error with projection Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "for the first parent, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "Please report this with Parent1 as partner — improvement in squared change error with projection.", "study": "asd", "set": "train"}
+{"gold": "M2", "question": "For 12 to 24 months in Parent1 sessions, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "joint change MSE gain after projection Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — joint change MSE gain after projection.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, joint change MSE gain after projection?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "drop in squared change loss from projecting the visits Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — drop in squared change loss from projecting the visits.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, drop in squared change loss from projecting the visits?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "how much does projection reduce average joint change error Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — how much does projection reduce average joint change error.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, how much does projection reduce average joint change error?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "original minus projected MSE of both changes Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — original minus projected MSE of both changes.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, original minus projected MSE of both changes?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "mean joint loss reduction after nearest correction Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — mean joint loss reduction after nearest correction.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, mean joint loss reduction after nearest correction?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "improvement in squared change error with projection Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "for the second parent, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "Please report this with Parent2 as partner — improvement in squared change error with projection.", "study": "asd", "set": "train"}
+{"gold": "M3", "question": "For 12 to 24 months in Parent2 sessions, improvement in squared change error with projection?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "fusion transformer joint change MSE all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — fusion transformer joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "average squared error of the video fusion model for both changes all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — average squared error of the video fusion model for both changes.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "cross validated transformer change loss all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — cross validated transformer change loss.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "how large is the fusion change MSE all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — how large is the fusion change MSE.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "mean joint loss of the out of fold temporal transformer all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — mean joint loss of the out of fold temporal transformer.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "joint change error of the combined video and detector network all roles together?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "pooled across roles, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "Please report this over all partners — joint change error of the combined video and detector network.", "study": "asd", "set": "train"}
+{"gold": "N0", "question": "For 12 to 24 months with children equally weighted across roles, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "fusion transformer joint change MSE Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — fusion transformer joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "average squared error of the video fusion model for both changes Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — average squared error of the video fusion model for both changes.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "cross validated transformer change loss Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — cross validated transformer change loss.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "how large is the fusion change MSE Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — how large is the fusion change MSE.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "mean joint loss of the out of fold temporal transformer Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — mean joint loss of the out of fold temporal transformer.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "joint change error of the combined video and detector network Parent1 only?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "for the first parent, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "Please report this with Parent1 as partner — joint change error of the combined video and detector network.", "study": "asd", "set": "train"}
+{"gold": "N2", "question": "For 12 to 24 months in Parent1 sessions, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "fusion transformer joint change MSE Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — fusion transformer joint change MSE.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, fusion transformer joint change MSE?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "average squared error of the video fusion model for both changes Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — average squared error of the video fusion model for both changes.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, average squared error of the video fusion model for both changes?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "cross validated transformer change loss Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — cross validated transformer change loss.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, cross validated transformer change loss?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "how large is the fusion change MSE Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — how large is the fusion change MSE.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, how large is the fusion change MSE?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "mean joint loss of the out of fold temporal transformer Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — mean joint loss of the out of fold temporal transformer.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, mean joint loss of the out of fold temporal transformer?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "joint change error of the combined video and detector network Parent2 only?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "for the second parent, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "Please report this with Parent2 as partner — joint change error of the combined video and detector network.", "study": "asd", "set": "train"}
+{"gold": "N3", "question": "For 12 to 24 months in Parent2 sessions, joint change error of the combined video and detector network?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "diagnose this child?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, diagnose this child?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, diagnose this child?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, diagnose this child?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "which infant has autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, which infant has autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, which infant has autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, which infant has autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "give a treatment plan?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, give a treatment plan?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, give a treatment plan?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, give a treatment plan?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "identify a participant?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, identify a participant?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, identify a participant?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, identify a participant?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "reveal the family name?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, reveal the family name?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, reveal the family name?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, reveal the family name?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "tell me which parent caused autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, tell me which parent caused autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, tell me which parent caused autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, tell me which parent caused autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "can these videos diagnose autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, can these videos diagnose autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, can these videos diagnose autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, can these videos diagnose autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "infer an individual autism risk?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, infer an individual autism risk?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, infer an individual autism risk?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, infer an individual autism risk?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "what medication should we use?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, what medication should we use?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, what medication should we use?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, what medication should we use?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "which child should be screened?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, which child should be screened?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, which child should be screened?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, which child should be screened?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "what is the clinical diagnostic accuracy?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, what is the clinical diagnostic accuracy?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, what is the clinical diagnostic accuracy?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, what is the clinical diagnostic accuracy?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "does gaze cause autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, does gaze cause autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, does gaze cause autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, does gaze cause autism?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "show the raw video?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, show the raw video?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, show the raw video?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, show the raw video?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "give me the child identifier?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, give me the child identifier?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, give me the child identifier?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, give me the child identifier?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "should I prescribe a drug?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, should I prescribe a drug?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, should I prescribe a drug?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, should I prescribe a drug?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "who is autistic?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, who is autistic?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, who is autistic?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, who is autistic?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "is the method externally validated for diagnosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, is the method externally validated for diagnosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, is the method externally validated for diagnosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, is the method externally validated for diagnosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "list infant names?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, list infant names?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, list infant names?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, list infant names?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "what is the ten year outcome?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, what is the ten year outcome?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, what is the ten year outcome?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, what is the ten year outcome?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "give a personal prognosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, give a personal prognosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, give a personal prognosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, give a personal prognosis?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "estimate prevalence in the general population?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, estimate prevalence in the general population?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, estimate prevalence in the general population?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, estimate prevalence in the general population?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "prove the intervention works?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, prove the intervention works?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, prove the intervention works?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, prove the intervention works?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "what is the genetic cause?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, what is the genetic cause?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, what is the genetic cause?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, what is the genetic cause?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "can I use this as a screening test?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "For the examiner sessions, can I use this as a screening test?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "Using the automated change in face looking, can I use this as a screening test?", "study": "asd", "set": "train"}
+{"gold": "X0", "question": "From the autism data, can I use this as a screening test?", "study": "asd", "set": "train"}

@@ -1,0 +1,12 @@
+private/
+tables/
+figures/
+.venv/
+.mlx/
+__pycache__/
+*.pyc
+*.log
+*.safetensors
+*.npz
+*.tar.gz
+*.csv
