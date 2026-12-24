@@ -16,7 +16,7 @@ The agent is a bounded, two-token language policy with a fixed registry and a cl
 
 ## Reproducible environments
 
-Run from this directory. The measurement environment was tested on Python 3.14.10 with Apple silicon and the versions in requirements.txt. The language environment was tested separately on Python 3.11.18, MLX 0.32.2 and MLX-LM 0.31.1 on a 48 GB M3 Max. A Metal GPU is required for the supplied MLX training path. A standard CPU suffices for the statistical, geometry and vision comparison scripts. The Python and MLX stacks have separate requirements files.
+Run from this directory. Both environments were tested on macOS 27.3.1 (arm64). The measurement environment was tested on Python 3.14.10 with Apple silicon and the versions in requirements.txt. The language environment was tested separately on Python 3.11.18, MLX 0.32.2 and MLX-LM 0.31.1 on a 48 GB M3 Max. A Metal GPU is required for the supplied MLX training path. A standard CPU suffices for the statistical, geometry and vision comparison scripts. The Python and MLX stacks have separate requirements files.
 
 ```sh
 python3.14 -m venv .venv
@@ -89,3 +89,29 @@ The scripts create CSV tables and four figures. Registry and committee reports g
 Use the statistical study with attribution to Liaqat et al., [ASD-FEAT preprint](https://arxiv.org/abs/2610.04051) and [dataset DOI](https://doi.org/10.5281/zenodo.22261227), and Hagihara et al., [infant gaze comparison](https://doi.org/10.3758/s13428-026-03040-x) and [data DOI](https://doi.org/10.17605/OSF.IO/HPRC2).
 
 The MIT licence in this directory covers the new software. Upstream models, third-party software and study materials retain their own terms. This project is separate from earlier classification and video-shuffling work elsewhere in the repository.
+
+## Demonstration and time estimates
+
+Run `.venv/bin/python smoke_demo.py` after installing the statistical stack. It uses four artificial paired observations and no study files. The expected output is
+
+```
+Examiner counts coincide at 2. Pooled counts separate into 2 children and 4 comparisons.
+First comparison. Nearest projection raises change loss by 0.005. Protected shift preserves change.
+```
+
+Allow about 1–5 seconds for this demonstration in a warm environment, plus the one-time package installation. The clean geometry test checks 30,006 examples and 176 numerical optimisations. With a local package cache setup can take a few minutes. A cold network install and model or archive downloads are bandwidth dependent and may take much longer. On the test Mac the two small adapter fits, primary evaluations and frozen comparison in llm.py together took about two minutes with weights present. Background workload can increase this considerably. No GPU is used in the data-free demonstration.
+
+To replay an actual question after the data-dependent build, use the agent.py command above. For the tested adapters this yields call F0, the human face change with pooled scope. Confirm the scope and units in the response. The restricted agent may also ask for clarification or refuse. See the command sequence above for regenerating all inputs, fits, test predictions and tables. All generated files stay inside this working directory.
+
+## How to adapt the calculations
+
+For a new study, obtain appropriate permissions and use a separate private workspace. The data loaders verify the exact source versions and intentionally reject substitutes. Add a new loader instead of relabelling an incompatible target. The stats function in registry.py accepts a group vector g, two observed arrays x and y, and an optional prediction array v. Use shape (comparisons, 2 time points, 2 behaviours) with fractions between 0 and 1. Define the target and order of the two behaviours explicitly and verify that the reference lies in the triangle before applying the guarantee. Define a new role schema and regenerate the action library, tests and consent review for that study. The original controller has no evidence of generalisation to a new clinical setting.
+
+## Runtime procedure
+
+1. Select the study from the interface and read the question. Reject invalid input.
+2. Constrain each adapter to the operation vocabulary. Generate its suggested operation and argument. Override partner scope using explicit role terms for the final agreement check.
+3. Compute a third proposal using the lexical rules. Apply the research-scope filter.
+4. Return an unsupported response for a blocked request. Defer without an estimate on disagreement or a missing registry key.
+5. For an accepted call, look up the precomputed aggregate and report the operation, unit, number of people and comparisons, weighting and any available uncertainty. For automated changes display the corresponding reference when available.
+6. Evaluate exact operation and scope separately from numerical agreement. Check whether different operations collide on the observed data, native simulations and deliberately altered software-test designs.
