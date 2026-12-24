@@ -29,17 +29,24 @@ def infer():
     import mlx.core as mx
     mx.set_default_device(mx.cpu)
     from llm import policy,route
+    # Expand the same quantized checkpoint once on CPU for native dense matrix products.
+    # This changes arithmetic precision versus the primary GPU evaluation.
+    from mlx_lm.utils import dequantize_model
     m,t=policy(8404)
+    m=dequantize_model(m)
+    m.set_dtype(mx.float32)
+    m.eval()
+    mx.eval(m.parameters())
     rows=read('private/scope-required.jsonl')
     results=[]
     for i in range(0,len(rows),4):
         results.extend(route(m,t,rows[i:i+4]))
         print('evaluated',len(results),flush=True)
-    write('private/scope-cpu.jsonl',results)
+    write('private/scope-fp32.jsonl',results)
 def score():
     reg=registry()
     cases=enumerate_cases()
-    raw=read('private/scope-cpu.jsonl')
+    raw=read('private/scope-fp32.jsonl')
     n=0
     with open('tables/final_scope.csv','w') as f:
         writer=csv.writer(f);writer.writerow(['sample','id','proposal','call','status','possible_release'])
