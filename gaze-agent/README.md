@@ -283,3 +283,9 @@ For fresh inference, first follow the MLX setup for the base 0.6B model and loca
 ```
 
 The first four entries in table-freeze.txt belong to the initial test. The last two document a follow-up on the first 50 selected tables, planned after the initial model results. The digests document local files without an external timestamp. The plans are in TABLE-CHECK.md and TABLE-FOLLOWUP.md. The initial evaluation uses a fixed hash ordering. The comparison on 50 tables is a subset of the first experiment. Never combine these rows into a new denominator. The additional display is written as figure8 and appears as Supplementary Fig. 3.
+
+### Comparing the same tables
+
+After the follow-up, run `.venv/bin/python paired_tables.py` on the derived codes in `tables/external_followup_items.csv`. This exploratory analysis compares the two full-input methods on the same tables. It also gives a control that passes only the marked request to the linear classifier. Using the explicit field boundary assumes that a user or upstream system has supplied it correctly.
+
+The all-table differences use the larger model minus each comparison method. The percentile intervals draw whole tables 20,000 times with replacement, preserving both directions, both field orders and every method together. The shared subset requires each full-input method to answer both isolated questions on a table correctly. The complementary subset is printed alongside it. The conditional results cannot estimate performance on a new question sample. This comparison was added after looking at the outcomes. It leaves the frozen predictions and plans unchanged.
