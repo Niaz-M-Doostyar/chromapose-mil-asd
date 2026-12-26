@@ -199,6 +199,8 @@ For a CPU reanalysis, copy the **tables** directory from the accompanying source
 .venv/bin/python contrast.py score
 .venv/bin/python context_order.py score
 .venv/bin/python audit_tables.py
+.venv/bin/python score_images.py
+.venv/bin/python controller_transfer.py
 .venv/bin/python audit_figures.py
 ```
 
@@ -212,6 +214,37 @@ For fresh inference on Apple silicon, complete the training and confirmation ste
 - `crossed.py` combines the two stored proposals with both routing policies. It also compares nearest examples, logistic regression and a constant refusal proposal. It reads `tables/final_calls.csv` and the public prompts. All feature vocabularies for the learned controls come from training rows. The analysis holds the complete set of evaluation texts fixed.
 - `wording.py` adds matching directly to operation descriptions and uses only the expanded instruction set for its learned controls. The generated tests share descriptions with this comparator.
 - `contrast.py` generates opposite requests with identical word unigram, bigram and within-word character features. The two sentences confound order with the cue used for context. `context_order.py` separates them. The protocol notes and hashes are local records, without independent time stamps.
-- `audit_tables.py` traces errors to aggregate outputs from `registry.csv` and checks the pair bound. `audit_figures.py` regenerates the revised figures, including the original measurement plot, from the complete source tables. It supersedes the earlier figure ordering in `plots.py`.
+- `audit_tables.py` traces errors to aggregate outputs from `registry.csv` and checks the pair bound. `audit_figures.py` regenerates the four main and two supplementary figures from the complete source tables. It supersedes the earlier figure ordering in `plots.py`.
 
 The application remains the originally tested prototype. The extra experiments document limitations with more than one named statistic. Always inspect the selected source, procedure and unit. No independent user study has tested the workflow.
+
+## Scanpath images, synthetic controls and model substitution
+
+This exploratory extension uses a separate [eye-tracking scanpath release, version 1](https://doi.org/10.6084/m9.figshare.7073087.v1) and the [study report](https://doi.org/10.2196/27706). Obtain Images.rar and Metadata.rar from that record under the provider’s terms. Keep them together outside this repository. SCAN_DIR is their directory. ASD_DIR contains metadata.tar.gz from ASD-FEAT and TOKYO_CSV points to the shared all_concat_2026Jan15_forSharing.csv file. Use the analysis environment with Pillow and a RAR-capable bsdtar as on macOS. Archive hashes are checked before reading any image. The scripts do not extract files to disk.
+
+Run these from a working copy with tables/registry.csv already generated or copied from the article source data.
+
+```bash
+.venv/bin/python -m unittest test_audit test_visual
+.venv/bin/python cohort_recheck.py "$ASD_DIR" "$TOKYO_CSV"
+.venv/bin/python measure_scanpaths.py "$SCAN_DIR"
+```
+
+The independent implementation of the joins checks matched source values, comparison units and leave-one-child sensitivity. The scanpath audit reads all files and reconciles metadata before computing aggregate coverage and central trace share. It checks all possible toroidal translations of every normalised participant map against the exact mean. No participant-level output is written. The synthetic time example uses specified coordinates and durations. It is not a reconstruction of any participant.
+
+VISUAL-STUDY.md records the exploratory design. image-freeze.txt gives software, plan and adapter digests. These local checks have no independent timestamp. The 120 menu presentations are distinct combinations of question, competitor and order. The 60 unordered question–menu pairs contain 57 distinct question texts. They reuse six contrasts. This exercise assumes the correct calculation is on the menu. It does not extend the live app.
+
+For fresh model calls, create private/ and complete the earlier MLX setup for the base and replay models. For the larger model, use a local Ollama installation with batiai/qwen3.6-27b:q4 (local digest prefix 30824a1e4eae). Only synthetic question text and schema definitions go to the loopback service. The large runs resume from the private text files. Start in a clean run directory to avoid mixing predictions. Use an identical environment if checking model outputs. Decoding can depend on hardware and runtime.
+
+```bash
+.venv/bin/python image_choices.py check
+.mlx/bin/python image_choices.py 0
+.mlx/bin/python image_choices.py 8404
+.mlx/bin/python image_choices.py large
+.mlx/bin/python controller_transfer.py infer
+.venv/bin/python score_images.py
+.venv/bin/python controller_transfer.py
+.venv/bin/python audit_figures.py
+```
+
+The last three commands also work from the accompanying tables without inference or individual data. They reuse stored choices if there are no private predictions. These files include order_items.csv for the original 200 contextual requests. The larger-model substitution followed inspection of the menu results. It passes the same user text and allowed proposals to a different decoder, then applies the unchanged final controller. Differences cannot be attributed to model size alone. Tables and reversals share requests, so do not sum test sizes across conditions. Main figures use indices 1–4 and supplementary figures use 6 and 7 in the figure scripts.

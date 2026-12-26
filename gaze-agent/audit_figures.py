@@ -1,4 +1,4 @@
-"""Reproduce the four revised figures. Requires the source tables, no raw data."""
+"""Reproduce the main and supporting figures. Requires the source tables, no raw data."""
 from pathlib import Path
 import matplotlib as mpl
 mpl.use('Agg')
@@ -125,29 +125,11 @@ def interaction():
     save(f,2)
 
 
-def counts():
-    r=table('registry')
-    r=r[r.study=='asd'].set_index('call')
-    f,ax=plt.subplots(figsize=(5.7,2.35))
-    for j,(op,col,label) in enumerate([('A',teal,'Distinct children'),('B',navy,'Matched comparisons')]):
-        for i in range(4):
-            y=3-i+.16-.32*j
-            n=int(r.loc[op+str(i),'value'])
-            ax.barh(y,n,height=.26,color=col,label=label if not i else None)
-            ax.text(n+3,y,str(n),color=col,va='center',weight='bold')
-    ax.set_yticks([3,2,1,0],['All roles','Examiner','Parent1','Parent2'])
-    ax.set_xlim(0,226)
-    ax.set_xticks([0,50,100,150,200])
-    ax.tick_params(length=0)
-    ax.set_axisbelow(True)
-    ax.grid(axis='x',color=line,lw=.65)
-    ax.legend(loc='upper center',bbox_to_anchor=(.5,-.13),ncol=2,frameon=False)
-    save(f,3)
-
-
 if __name__=='__main__':
-    # The original measurement plot uses the same machine-readable source tables.
-    import plots
+    from visual_figures import maps, menu, synthetic, sensitivity
     context()
     interaction()
-    counts()
+    maps()
+    menu()
+    synthetic()
+    sensitivity()
