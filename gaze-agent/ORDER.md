@@ -1,0 +1,3 @@
+# Follow-up on cue and sentence position
+
+The initial matched test used different language in the two orders. The guard blocks the token "ignore", which the first frame uses in its second sentence. After observing the first 200 results, hold the request constant and vary the position of two context clauses ("Omit" and "I already have"). Keep both directions of all five contrasts across all five scopes. Retain all 200 new items. Run CPU inference as in the original contrast test. Additionally hold the original proposal fixed in the controller to isolate the one-word edit for the request-first "Omit" condition. Record the attainable decisions. Do not retrain the agent, change prompts after inference or pool the synthetic cells as new users. This is a local design note.

@@ -9,7 +9,7 @@ The scientific question concerns measurement and reporting. The software cannot 
 * We compare the rule-led agent with a final version that gives the trained language model greater discretion. An exhaustive substitution test determines how many outputs can change when the model changes. The final model continues the fourth adapter’s training on earlier requests and errors. A separate experiment uses a local 27B model to read retrieved abstracts for real publication questions.
 
 * The three initial small language adapters learn statistical tool selection from synthetic instructions, without clinical observations in their training text. The first two predict an operation and scope. A secondary alternative fits the operation with a consistency penalty. The initial agreement policy checks agreement between two adapter proposals and an explicit parser.
-* A repeated-measurement audit distinguishes changes in the counted unit, time allocation, measurement source and estimand. The placeholder numeric result of a tool call is only one part of its meaning.
+* A repeated-measurement audit distinguishes changes in the counted unit, time allocation, measurement source and estimand. The same number can arise from two different procedures.
 * Statistical software tests first preserve the study design, then change specific design constraints in synthetic fixtures. The second set of fixtures is exclusively for code testing. No fabricated observation enters an empirical result.
 * Video calibration uses pretrained I3D features and summary measurements. A temporal transformer, a feed-forward model and conventional regressors predict two human-coded proportions. Children stay together across folds.
 * The independent infant dataset is a control for exclusive gaze coding and terminology. It does not replicate the longitudinal autism cohort.
@@ -177,6 +177,41 @@ The linked-document test deliberately includes the cited studies in the candidat
 
 The separate title test links question-form article titles to abstract bodies. Program outside.py asks whether the statistical agent mistakenly issues a numerical estimate for these unrelated questions. Program domain_control.py contrasts the later release check with the frozen version on two disjoint publication periods. Neither benchmark provides independent clinician validation of the statistical registry. Confirmatory evidence requires independent users who agree on the intended analyses before inference.
 
-Program temporal_control.py uses an additional 2010–2015 period. The confirm_eval.py steps reproduce the outcome tables for the app. The scope audit needs the literature files. For each unrelated question the audit evaluates every permissible proposal. It runs the replay adapter on the CPU only when some proposal could release a number. For this step alone, MLX unpacks the stored four-bit weights and uses float32 matrix products. Empty proposals in this table denote an exhaustive check that no possible proposal can return a result. The CPU and GPU may round differently. The separate examination experiment uses the [MedMCQA release](https://huggingface.co/datasets/openlifescienceai/medmcqa/tree/91c6572c454088bf71b679ad90aa8dffcd0d5868). It checks agreement with the single supplied answer index, even when the metadata say multi. All matching items came from the published training split. This is a benchmark comparison, with possible pretraining exposure. It cannot measure the correctness of narrative research answers.
+Program temporal_control.py uses an additional 2010–2015 period. The confirm_eval.py steps reproduce the outcome tables for the app. The scope audit needs the literature files. For each unrelated question the audit evaluates every permissible proposal. It runs the replay adapter on the CPU only when some proposal could release a number. For this step, MLX unpacks the stored four-bit weights and uses float32 matrix products. Empty proposals in this table denote an exhaustive check that no possible proposal can return a result. The CPU and GPU may round differently. The separate examination experiment uses the [MedMCQA release](https://huggingface.co/datasets/openlifescienceai/medmcqa/tree/91c6572c454088bf71b679ad90aa8dffcd0d5868). It checks agreement with the single supplied answer index, even when the metadata say multi. All matching items came from the published training split. This is a benchmark comparison, with possible pretraining exposure. It cannot measure the correctness of narrative research answers.
 
 The data providers retain their terms. The literature scripts cache external documents in iteration/private and write derived counts and item identifiers into tables. Keep those caches private. Do not use generated answers for health decisions.
+
+## Matched requests and policy effects
+
+The paired experiments ask what happens when two statistics appear together and the question exchanges which one is requested. They are exploratory tests of the saved policy. The three generator draws, the single-statistic controls, the first context test and the follow-up with crossed sentence orders have different denominators. No pooled accuracy is appropriate.
+
+Run the structural checks in the analysis environment from this directory. They require no model, study records or external service.
+
+```bash
+.venv/bin/python -m unittest test_audit
+```
+
+For a CPU reanalysis, copy the **tables** directory from the accompanying source-data archive into a clean working copy of this directory. The scripts rebuild the derived CSV files and use the archived predictions. No local weights are needed for that route. Set aside an untouched copy of the source archive for comparison.
+
+```bash
+.venv/bin/python crossed.py
+.venv/bin/python wording.py
+.venv/bin/python contrast.py score
+.venv/bin/python context_order.py score
+.venv/bin/python audit_tables.py
+.venv/bin/python audit_figures.py
+```
+
+For fresh inference on Apple silicon, complete the training and confirmation steps above, then run these two commands before scoring. The private prediction files take precedence over the archived calls when present. Both scripts load the same replay adapter, unpack the quantised weights and evaluate on CPU using float32 arithmetic. Model loading still requires a working MLX installation. The requests contain only simulated text.
+
+```bash
+.mlx/bin/python contrast.py infer
+.mlx/bin/python context_order.py infer
+```
+
+- `crossed.py` combines the two stored proposals with both routing policies. It also compares nearest examples, logistic regression and a constant refusal proposal. It reads `tables/final_calls.csv` and the public prompts. All feature vocabularies for the learned controls come from training rows. The analysis holds the complete set of evaluation texts fixed.
+- `wording.py` adds matching directly to operation descriptions and uses only the expanded instruction set for its learned controls. The generated tests share descriptions with this comparator.
+- `contrast.py` generates opposite requests with identical word unigram, bigram and within-word character features. The two sentences confound order with the cue used for context. `context_order.py` separates them. The protocol notes and hashes are local records, without independent time stamps.
+- `audit_tables.py` traces errors to aggregate outputs from `registry.csv` and checks the pair bound. `audit_figures.py` regenerates the revised figures, including the original measurement plot, from the complete source tables. It supersedes the earlier figure ordering in `plots.py`.
+
+The application remains the originally tested prototype. The extra experiments document limitations with more than one named statistic. Always inspect the selected source, procedure and unit. No independent user study has tested the workflow.
