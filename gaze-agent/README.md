@@ -248,3 +248,38 @@ For fresh model calls, create private/ and complete the earlier MLX setup for th
 ```
 
 The last three commands also work from the accompanying tables without inference or individual data. They reuse stored choices if there are no private predictions. These files include order_items.csv for the original 200 contextual requests. The larger-model substitution followed inspection of the menu results. It passes the same user text and allowed proposals to a different decoder, then applies the unchanged final controller. Differences cannot be attributed to model size alone. Tables and reversals share requests, so do not sum test sizes across conditions. Main figures use indices 1–4 and supplementary figures use 6 and 7 in the figure scripts.
+
+## Bounds for constrained calls and independent database questions
+
+The new experiments address a question about the software. Can any deterministic selector using the same inputs reach the requested statistic after the controller acts? Each request has a set of proposals the controller would turn into the correct call. For each distinct input, count the most requests any single proposal could satisfy and sum these counts. This is a label-dependent ceiling for the fixed observations. It uses no trained weights. It is not a prediction procedure.
+
+The database benchmark uses [WikiSQL](https://github.com/salesforce/WikiSQL/tree/cffb423077756d04c1bac5bcd45167c86903fbcb), described by [Zhong, Xiong and Socher](https://arxiv.org/abs/1709.00103). The human paraphrases come from the original release. This experiment supplies field labels, chooses question pairs and restricts output to six aggregation classes. No query is executed. No raw database, question text from the source or prediction table is in this repository. This experiment evaluates a different software task. It cannot establish how autism researchers interact with the study prototype.
+
+For replay, copy the accompanying tables into tables/ as described above. These checks do not need source text, model files or a local inference service. The scripts rebuild summaries and the additional display from archived anonymous codes. The separation control joins repeated contrasts to their source requests without treating repeats as new questions.
+
+```bash
+.venv/bin/python -m unittest test_audit test_visual test_roles
+.venv/bin/python role_fields.py
+.venv/bin/python external_scores.py
+.venv/bin/python external_followup.py
+.venv/bin/python external_display.py
+```
+
+For recomputation, obtain the [official release archive](https://github.com/salesforce/WikiSQL/raw/cffb423077756d04c1bac5bcd45167c86903fbcb/data.tar.bz2) under its upstream terms. Save it as private/wiki/data.tar.bz2. The digest check precedes reading. Training and test splits stay separate. Do not copy the resulting private/ directory into a public repository. To reconstruct the integer representation groups from the training and test files use the analysis environment.
+
+```bash
+.venv/bin/python external_operators.py freeze
+.venv/bin/python decision_bound.py
+```
+
+For fresh inference, first follow the MLX setup for the base 0.6B model and local Ollama setup for the 27B model. Run freeze before inference. The following commands have no cloud inference dependency. Use a new run directory to avoid resuming a different attempt. The numerical labels and order can be compared with the archived test codes. The base path uses one restricted token decision and the larger model uses a JSON enum. Hardware and runtime versions can affect decoding.
+
+```bash
+.mlx/bin/python external_operators.py infer
+.venv/bin/python external_scores.py fit
+.mlx/bin/python external_followup.py infer
+.venv/bin/python external_followup.py
+.venv/bin/python external_display.py
+```
+
+The first four entries in table-freeze.txt belong to the initial test. The last two document a follow-up on the first 50 selected tables, planned after the initial model results. The digests document local files without an external timestamp. The plans are in TABLE-CHECK.md and TABLE-FOLLOWUP.md. The initial evaluation uses a fixed hash ordering. The comparison on 50 tables is a subset of the first experiment. Never combine these rows into a new denominator. The additional display is written as figure8 and appears as Supplementary Fig. 3.
